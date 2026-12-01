@@ -22,7 +22,7 @@
   </a>
 </p>
 
-<p align="center">
+<p align="center">     
   <a href="https://youtu.be/mIeVcpwWP2Q">
     <img src="https://img.youtube.com/vi/mIeVcpwWP2Q/maxresdefault.jpg" alt="Video Thumbnail" width="800">
   </a>
